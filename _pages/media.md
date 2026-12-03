@@ -13,9 +13,9 @@ nav_order: 7
   <img src="{{ '/assets/img/media_preview/logo_tablebriefings.svg' | relative_url }}" alt="Table.Briefings Logo" style="width:105px; height:auto; flex-shrink:0;">
   <div style="border:1px solid #ccc; border-radius:10px; padding:1em; background-color:#f9f9f9; flex:1;">
     <strong><a href="https://table.media/podcast/2026-12-03-was-tun-sie-fuer-das-ehrenamt-herr-rauhe" target="_blank">
-      Was tun Sie für das Ehrenamt, Herr Rauhe?
+      Entzaubert sich die AfD, wenn sie in Verantwortung kommt?
     </a></strong><br>
-    <em>Table.Briefings, Table.Today – December 3, 2026</em>
+    <em>Table.Briefings, Table.Today, episode “Was tun Sie für das Ehrenamt, Herr Rauhe?” – December 3, 2026</em>
     <p>“Heike Klüver, Politikwissenschaftlerin und Professorin an der Humboldt-Universität zu Berlin, hält die Hoffnung auf eine Entzauberung der AfD in Regierungsverantwortung für falsch. Für eine Studie hat sie rund 1300 Regierungen in 57 Demokratien untersucht: ‘Was wir gefunden haben, dass letztlich es ganz und gar nicht so ist, dass die rechtsradikalen und politischen Parteien verlieren würden dadurch. Also nicht enttarnt werden, sondern stattdessen eher zugewinnen im Schnitt um fünf bis sechs Prozentpunkte.’ Den demokratischen Parteien rät Klüver, nicht die Migrationsthemen der AfD zu kopieren, sondern auf eigene Stärken wie den sozialen Wohnungsbau zu setzen.”</p>
   </div>
 </div>
