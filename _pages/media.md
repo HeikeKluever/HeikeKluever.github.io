@@ -16,7 +16,7 @@ nav_order: 7
       Entzaubert sich die AfD, wenn sie in Verantwortung kommt?
     </a></strong><br>
     <em>Table.Briefings, Table.Today, episode “Was tun Sie für das Ehrenamt, Herr Rauhe?” – December 3, 2026</em>
-    <p>“Heike Klüver, Politikwissenschaftlerin und Professorin an der Humboldt-Universität zu Berlin, hält die Hoffnung auf eine Entzauberung der AfD in Regierungsverantwortung für falsch. Für eine Studie hat sie rund 1300 Regierungen in 57 Demokratien untersucht: ‘Was wir gefunden haben, dass letztlich es ganz und gar nicht so ist, dass die rechtsradikalen und politischen Parteien verlieren würden dadurch. Also nicht enttarnt werden, sondern stattdessen eher zugewinnen im Schnitt um fünf bis sechs Prozentpunkte.’ Den demokratischen Parteien rät Klüver, nicht die Migrationsthemen der AfD zu kopieren, sondern auf eigene Stärken wie den sozialen Wohnungsbau zu setzen.”</p>
+    <p>“Heike Klüver, Politikwissenschaftlerin und Professorin an der Humboldt-Universität zu Berlin, hält die Hoffnung, die AfD werde sich in Regierungsverantwortung selbst entzaubern, für einen Trugschluss. Für eine Studie hat sie rund 1.300 Regierungen in 57 Demokratien untersucht: ‘Wir haben festgestellt, dass rechtsradikale Parteien durch eine Regierungsbeteiligung keineswegs verlieren. Sie werden nicht entzaubert. Im Gegenteil: Im Schnitt gewinnen sie sogar fünf bis sechs Prozentpunkte hinzu.’ Den demokratischen Parteien rät Klüver, wieder selbst die Agenda zu setzen, statt ständig über Migration zu sprechen. Sie sollten Themen in den Vordergrund stellen, bei denen sie selbst als kompetenter gelten. Ebenso lohne es sich, Themen zu betonen, bei denen die AfD andere Positionen vertritt als ihre eigenen Wählerinnen und Wähler.”</p>
   </div>
 </div>
 
