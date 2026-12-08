@@ -450,7 +450,7 @@ Umgang mit den Rechtspopulisten in Deutschland funktioniert.”</p>
       </a>
     </strong><br>
     <em>Mission Wertvoll, NEU DENKEN – December 8, 2026</em>
-    <p>“Wie sollten demokratische Parteien mit politischen Kräften umgehen, die zentrale Prinzipien unserer Demokratie angreifen? Während die einen in der Brandmauer ein unverzichtbares Instrument zum Schutz unserer Demokratie sehen, hoffen andere, rechtspopulistische Parteien durch die Übernahme politischer Verantwortung zu entzaubern. Doch welche dieser Strategien ist tatsächlich erfolgreich? Und was können wir in Deutschland aus den Erfahrungen anderer Länder lernen? Darüber spricht Maja Göpel mit Heike Klüver, Professorin für Vergleichende Politikwissenschaft an der Humboldt-Universität zu Berlin.”</p>
+    <p>“Wie sollten demokratische Parteien mit politischen Kräften umgehen, die zentrale Prinzipien unserer Demokratie angreifen? Während die einen in der Brandmauer ein unverzichtbares Instrument zum Schutz unserer Demokratie sehen, hoffen andere, rechtspopulistische Parteien durch die Übernahme politischer Verantwortung zu entzaubern. […] Darüber spricht Maja Göpel mit Heike Klüver, Professorin für Vergleichende Politikwissenschaft an der Humboldt-Universität zu Berlin.”</p>
   </div>
 </div>
 
