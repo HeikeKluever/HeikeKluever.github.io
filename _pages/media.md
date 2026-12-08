@@ -442,6 +442,19 @@ Umgang mit den Rechtspopulisten in Deutschland funktioniert.”</p>
 <h2>outreach</h2>
 
 <div style="display:flex; gap:1em; align-items:center; margin:1em 0">
+  <img src="{{ '/assets/img/media_preview/logo_neudenken.png' | relative_url }}" alt="NEU DENKEN Podcast Logo" style="width:105px; height:auto; flex-shrink:0;">
+  <div style="border:1px solid #ccc; border-radius:10px; padding:1em; background-color:#f9f9f9; flex:1;">
+    <strong>
+      <a href="https://www.mission-wertvoll.org/neu-denken-brandmauer-mit-heike-kluever/" target="_blank">
+        NEU DENKEN: Brandmauer mit Heike Klüver
+      </a>
+    </strong><br>
+    <em>Mission Wertvoll, NEU DENKEN – December 8, 2026</em>
+    <p>“Wie sollten demokratische Parteien mit politischen Kräften umgehen, die zentrale Prinzipien unserer Demokratie angreifen? Während die einen in der Brandmauer ein unverzichtbares Instrument zum Schutz unserer Demokratie sehen, hoffen andere, rechtspopulistische Parteien durch die Übernahme politischer Verantwortung zu entzaubern. Doch welche dieser Strategien ist tatsächlich erfolgreich? Und was können wir in Deutschland aus den Erfahrungen anderer Länder lernen? Darüber spricht Maja Göpel mit Heike Klüver, Professorin für Vergleichende Politikwissenschaft an der Humboldt-Universität zu Berlin.”</p>
+  </div>
+</div>
+
+<div style="display:flex; gap:1em; align-items:center; margin:1em 0">
   <img src="{{ '/assets/img/media_preview/logo_3sat.svg' | relative_url }}" alt="3sat Logo" style="width:105px; height:auto; flex-shrink:0;">
   <div style="border:1px solid #ccc; border-radius:10px; padding:1em; background-color:#f9f9f9; flex:1;">
     <strong>
